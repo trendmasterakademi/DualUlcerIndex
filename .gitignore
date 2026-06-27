@@ -1,0 +1,8 @@
+# Compiled binaries
+*.ex4
+*.ex5
+
+# Logs and temporary files
+*.log
+*.bak
+.DS_Store
